@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา</title>
+    <style>
+        /* จัดเลย์เอาต์เบื้องต้นให้ Label และ Input เรียงเป็นคอลัมน์ตรงกันเหมือนในภาพ */
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+        }
+
+        fieldset {
+            max-width: 500px;
+            padding: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 12px;
+        }
+
+        .form-group label {
+            width: 120px;
+            padding-top: 4px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 250px;
+            padding: 4px;
+            box-sizing: border-box;
+        }
+
+        .form-group select {
+            width: 150px;
+            padding: 4px;
+        }
+
+        .button-group {
+            margin-left: 120px;
+            margin-top: 10px;
+        }
+
+        .button-group button {
+            padding: 6px 14px;
+            margin-right: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>ติดต่อเรา</h1>
+        <form action="http://localhost:8080/index.html" method="POST"><button type="button"
+                aria-label="ปิดแบบฟอร์มติดต่อ">×</button>
+            <fieldset>
+                <legend>แบบฟอร์มติดต่อ</legend>
+
+                <div class="form-group">
+                    <label for="name">ชื่อ</label>
+                    <input type="text" id="name" name="name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">อีเมล</label>
+                    <input type="email" id="email" name="email" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">หัวข้อ</label>
+                    <select id="topic" name="topic">
+                        <option value="question">สอบถามทั่วไป</option>
+                        <option value="complaint">แจ้งปัญหา</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">เบอร์โทรศัพท์</label>
+                    <input type="tel" id="phone" name="phone" placeholder="0812345678" pattern="0[0-9]{9}"
+                        maxlength="10" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="message">ข้อความ</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit">ส่งข้อความ</button>
+                    <button type="button" aria-label="ปิดแบบฟอร์มติดต่อ">&times;</button>
+                </div>
+            </fieldset>
+        </form>
+    </main>
+</body>
+
+</html>
