@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+        }
+
+        fieldset {
+            max-width: 450px;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 12px 10px;
+            align-items: start;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 4px;
+            box-sizing: border-box;
+        }
+
+        select {
+            width: 160px;
+            padding: 4px;
+        }
+
+        button {
+            padding: 6px 14px;
+            cursor: pointer;
+            justify-self: start;
+        }
+
+        button[type="submit"] {
+            grid-column: 2;
+        }
+
+        button[type="button"] {
+            grid-column: 2;
+            margin-left: 110px;
+            margin-top: -43px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>ติดต่อเรา</h1>
+        <form action="http://localhost:8080/index.html" method="POST">
+            <fieldset>
+                <legend>แบบฟอร์มติดต่อ</legend>
+
+                <label for="name">ชื่อ</label>
+                <input type="text" id="name" name="name" required />
+
+                <label for="email">อีเมล</label>
+                <input type="email" id="email" name="email" required />
+
+                <label for="topic">หัวข้อ</label>
+                <select id="topic" name="topic">
+                    <option value="question">สอบถามทั่วไป</option>
+                    <option value="complaint">แจ้งปัญหา</option>
+                </select>
+
+                <label for="phone">เบอร์โทรศัพท์</label>
+                <input type="tel" id="phone" name="phone" placeholder="0812345678" pattern="0[0-9]{9}" maxlength="10"
+                    required />
+
+                <label for="message">ข้อความ</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">ส่งข้อความ</button>
+                <button type="button" aria-label="ปิดแบบฟอร์มติดต่อ">&times;</button>
+            </fieldset>
+        </form>
+    </main>
+</body>
+
+</html>
